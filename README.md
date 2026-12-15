@@ -1,3 +1,5 @@
+**English** | [Česky](README.cs.md)
+
 # Homelab monitoring: Uptime Kuma + Discord
 
 A lightweight monitoring and alerting setup for a home server environment. **Uptime Kuma** watches the services, **Discord** is the notification target, and a clear channel structure keeps routine information apart from things that need a human.
